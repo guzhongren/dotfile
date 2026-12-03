@@ -74,3 +74,6 @@ fi
 eval "$(rtk llm-proxy start --env)"
 
 eval "$(starship init zsh)"
+
+# ssh with bitwarden
+export SSH_AUTH_SOCK=~/.bitwarden-ssh-agent.sock
