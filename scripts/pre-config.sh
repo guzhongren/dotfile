@@ -53,7 +53,7 @@ config_ai_api_key_in_keychain() {
 }
 
 create_base_folders;
-show_ssh_todo;
+# show_ssh_todo;
 config_git_infra;
 config_ai_api_key_in_keychain;
 

@@ -25,6 +25,7 @@ create_syslinks() {
   link_dotfile "${REPO_ROOT}/config/starship/starship.toml" "$HOME/.config/starship.toml"
   link_dotfile "${REPO_ROOT}/config/zed/settings.json" "$HOME/.config/zed/settings.json"
   link_dotfile "${REPO_ROOT}/config/.ssh/config" "$HOME/.ssh/config"
+  link_dotfile "${REPO_ROOT}/config/.ssh/allowed_signers" "$HOME/.ssh/allowed_signers"
 }
 
 
@@ -163,7 +164,7 @@ config_clipboard_history_in_spotlight() {
 }
 
 create_syslinks;
-config_gpg;
+# config_gpg;
 install_config_zsh;
 # install_config_fish;
 shell_change;

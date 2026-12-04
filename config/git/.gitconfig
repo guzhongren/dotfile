@@ -1,11 +1,15 @@
 [user]
 	email = guzhongren@live.cn
 	name = guzhongren
-	signingkey = D18AEC180356622D
+	signingkey = key::ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB1oBzG9YuZ7IKfeqg/rAVP79gJIcxN5lMAwosqLWKZ/ github access
+[gpg]
+  format = ssh
+[gpg "ssh"]
+  allowedSignersFile = ~/.ssh/allowed_signers
 [commit]
 	gpgSign = true
 [tag]
-	forceSignAnnotated = true
+	gpgsign = true
 [core]
   excludesfile = ~/.gitignore-global
 
